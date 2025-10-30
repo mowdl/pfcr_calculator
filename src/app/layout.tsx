@@ -2,16 +2,13 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import QueryProvider from "@/components/QueryProvider";
+import { Toaster } from "@/components/ui/sonner";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import localFont from 'next/font/local'
+ 
+const aspekta = localFont({
+  src: './AspektaVF.woff2',
+})
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -31,9 +28,10 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <QueryProvider>
         <body
-          className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+          className={`${aspekta.className} antialiased`}
         >
           {children}
+          <Toaster />          
         </body>
       </QueryProvider>
     </html>

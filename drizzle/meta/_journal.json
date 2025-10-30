@@ -8,6 +8,13 @@
       "when": 1761853350242,
       "tag": "0000_typical_silver_sable",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1761864178541,
+      "tag": "0001_new_patriot",
+      "breakpoints": true
     }
   ]
 }

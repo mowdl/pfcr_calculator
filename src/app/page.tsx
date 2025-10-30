@@ -1,7 +1,7 @@
 'use client'
 
 import { Button } from "@/components/ui/button";
-import { getNumbers, insertNumber } from "@/drizzle";
+import { getNumbers, insertNumber } from "@/drizzle/testTable";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
 export default function Home() {
