@@ -1,6 +1,7 @@
 "use client"
 
 import { useState, type ComponentProps } from "react"
+import Link from "next/link"
 import { useRouter } from "next/navigation"
 import * as z from "zod"
 import { useForm } from "@tanstack/react-form"
@@ -187,6 +188,11 @@ export function SignupForm({
         <Field>
           <Button type="submit" disabled={isSubmitting}>
             {isSubmitting ? "Creating..." : "Create Account"}
+          </Button>
+        </Field>
+        <Field>
+          <Button type="button" variant="outline" asChild>
+            <Link href="/login">Already registered? Sign in</Link>
           </Button>
         </Field>
       </FieldGroup>
