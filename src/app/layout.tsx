@@ -28,7 +28,6 @@ export default function RootLayout({
     <html lang="en" className="dark">
     <QueryProvider>
       <body className={`${aspekta.className} antialiased`}>
-        <Navbar />
         {children}
         <Toaster />
       </body>

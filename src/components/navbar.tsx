@@ -7,16 +7,19 @@ import { Logo } from "@/components/logo"
 import { Button } from "@/components/ui/button"
 import { authClient, useSession } from "@/lib/auth-client"
 import { motion } from "motion/react"
+import { useRouter } from "next/navigation"
 
 export function Navbar() {
   const { data: session } = useSession()
   const user = session?.user ?? null
   const [isSigningOut, setIsSigningOut] = useState(false)
+  const router = useRouter()
 
   const handleLogout = async () => {
     try {
       setIsSigningOut(true)
       await authClient.signOut()
+      router.refresh()
     } catch (error) {
       console.error(error)
     } finally {

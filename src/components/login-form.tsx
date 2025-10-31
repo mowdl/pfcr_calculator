@@ -17,6 +17,7 @@ import {
 import { Input } from "@/components/ui/input"
 import { authClient } from "@/lib/auth-client"
 import { cn } from "@/lib/utils"
+import { motion } from "motion/react"
 
 const formSchema = z.object({
   email: z.string().email("Invalid email address"),
@@ -135,8 +136,21 @@ export function LoginForm({
           </Button>
         </Field>
         <Field>
-          <Button type="button" variant="outline" asChild>
-            <Link href="/signup">Need an account? Sign up</Link>
+          <Button
+            type="button"
+            variant="outline"
+            asChild
+            className="group relative overflow-hidden"
+          >
+            <Link href="/signup" className="relative flex items-center">
+              <motion.span
+                aria-hidden="true"
+                className="absolute inset-0 bg-primary transition-transform duration-200 ease-out rotate-30 scale-y-800 scale-x-220 translate-x-[-130%] translate-y-full group-hover:translate-x-0 group-hover:translate-y-0"
+              />
+              <span className="relative z-10 transition-colors duration-800 group-hover:text-black">
+                Need an account? Sign up
+              </span>
+            </Link>
           </Button>
         </Field>
       </FieldGroup>
