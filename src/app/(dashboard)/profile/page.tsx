@@ -343,7 +343,7 @@ export default function ProfileSettingsPage() {
                 </FieldContent>
               </Field>
 
-              <Field orientation="responsive">
+              {/* <Field orientation="responsive">
                 <FieldLabel htmlFor="autoSaveEnabled">
                   Auto save scenarios
                 </FieldLabel>
@@ -366,7 +366,7 @@ export default function ProfileSettingsPage() {
                     <span>Enable automatic saving of calculator inputs.</span>
                   </label>
                 </FieldContent>
-              </Field>
+              </Field> */}
             </FieldGroup>
 
             <CardFooter className="px-0">
