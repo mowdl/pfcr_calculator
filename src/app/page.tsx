@@ -19,26 +19,12 @@ const currencyFormatter = new Intl.NumberFormat("en-US", {
   maximumFractionDigits: 2,
 })
 
-const percentFormatter = new Intl.NumberFormat("en-US", {
-  style: "percent",
-  minimumFractionDigits: 1,
-  maximumFractionDigits: 1,
-})
-
 function formatCurrency(value: number) {
   if (!Number.isFinite(value)) {
     return currencyFormatter.format(0)
   }
 
   return currencyFormatter.format(value)
-}
-
-function formatPercent(value: number) {
-  if (!Number.isFinite(value)) {
-    return percentFormatter.format(0)
-  }
-
-  return percentFormatter.format(value)
 }
 
 function parseAmount(value: string) {
