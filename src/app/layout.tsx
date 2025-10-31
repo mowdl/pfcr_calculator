@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import QueryProvider from "@/components/QueryProvider";
+import { Navbar } from "@/components/navbar";
 import { Toaster } from "@/components/ui/sonner";
 
 import localFont from 'next/font/local'
@@ -25,14 +26,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <QueryProvider>
-        <body
-          className={`${aspekta.className} antialiased`}
-        >
-          {children}
-          <Toaster />          
-        </body>
-      </QueryProvider>
+    <QueryProvider>
+      <body className={`${aspekta.className} antialiased`}>
+        <Navbar />
+        {children}
+        <Toaster />
+      </body>
+    </QueryProvider>
     </html>
   );
 }
