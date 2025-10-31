@@ -49,7 +49,8 @@ function MetricCard({
   const safeValue = Number.isFinite(value) ? value : 0
 
   return (
-    <div className="rounded-lg border border-border/60 bg-background p-4 shadow-sm">
+    // <div className="rounded-lg border border-[#2c3832] bg-linear-to-b from-[#191f1c] to-[#0f0a0a] p-4 shadow-sm">
+    <div className="rounded-lg bg-black shadow-glow-green p-4">
       <p className="text-xs uppercase tracking-wide text-muted-foreground">
         {title}
       </p>

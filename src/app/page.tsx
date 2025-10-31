@@ -138,7 +138,7 @@ export default function Home() {
   }
 
   return (
-    <main className="bg-linear-to-b from-background via-background to-muted/40">
+    <main className="">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-6 py-10">
         <section className="space-y-4">
           <div className="inline-flex items-center gap-3 rounded-full border border-primary/20 bg-primary/5 px-4 py-2 text-xs font-semibold tracking-wide text-primary">

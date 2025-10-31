@@ -157,21 +157,24 @@ export function ScenarioSetupCard({
             </div>
 
             <div className="mt-4 flex-1 overflow-hidden">
-              <div className="space-y-2 overflow-y-auto pr-1 h-[360px]">
+              <div className="space-y-3 overflow-y-auto pr-1 h-[360px]">
                 {days.map((day, index) => (
                   <div
                     key={day.id}
-                    className="border-border/60 bg-muted/40 flex items-center gap-3 rounded-lg border px-3 py-3"
+                    className="grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2"
                   >
-                    <div className="min-w-[72px] text-sm font-medium text-muted-foreground">
+                    <Label
+                      htmlFor={`day-${day.id}`}
+                      className="text-xs font-medium uppercase tracking-wide text-muted-foreground min-w-[72px]"
+                    >
                       Day {index + 1}
-                    </div>
+                    </Label>
                     <Input
-                      aria-label={`Profit for day ${index + 1}`}
+                      id={`day-${day.id}`}
                       type="number"
                       step="0.01"
                       inputMode="decimal"
-                      className="flex-1"
+                      className="h-10"
                       value={day.value}
                       onChange={(event) => updateDayValue(day.id, event.target.value)}
                     />

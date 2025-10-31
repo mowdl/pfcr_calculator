@@ -125,9 +125,10 @@ export function BarChartCard<TData extends Record<string, unknown>>({
                       key={`${valueKey}-${index}`}
                       fill={
                         exceeds
-                          ? "hsl(var(--destructive))"
-                          : `var(--color-${valueKey})`
+                          ? "var(--color-destructive)"
+                          : `var(--color-primary)`
                       }
+                      style={{ transition: "fill 300ms ease" }}
                     />
                   )
                 })}
